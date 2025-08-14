@@ -1,0 +1,2 @@
+# Bullyng-paia
+É paia 
